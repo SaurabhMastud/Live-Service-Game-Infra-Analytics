@@ -1,0 +1,4 @@
+n_regions,best_combination,pct_countries_covered
+1,EU-West,50.8
+2,Asia-SE + EU-West,69.5
+3,Asia-SE + EU-West + NA-East,83.1

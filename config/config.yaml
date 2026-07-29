@@ -1,0 +1,34 @@
+# ============================================================
+# Project configuration — Live-Service Games Analytics
+# Fill in your API keys below before running notebook 01.
+# NEVER commit this file with real keys to a public repo.
+# ============================================================
+
+rawg:
+  api_key: "YOUR_RAWG_API_KEY_HERE"        # from https://rawg.io/apidocs
+  base_url: "https://api.rawg.io/api"
+  # Game selection filters
+  tags: "multiplayer"                       # online/live-service signal
+  platforms: "4,187,186"                    # 4=PC, 187=PS5, 186=Xbox Series S/X
+  dates: "2015-01-01,2026-07-01"
+  ordering: "-added"                        # most popular first
+  page_size: 40
+  max_games: 400                            # 200-400 per PRD
+
+ripe_atlas:
+  api_key: "YOUR_RIPE_ATLAS_API_KEY_HERE"   # from https://atlas.ripe.net/keys/ (optional — only needed to create new measurements, not to read public data)
+  base_url: "https://atlas.ripe.net/api/v2"
+  # Candidate server regions -> we use RIPE Anchors in these countries
+  # as stand-ins for game-server locations (no credits needed to READ
+  # their public anchoring ping measurements).
+  candidate_regions:
+    EU-West:   { country: "DE", city_hint: "Frankfurt" }
+    NA-East:   { country: "US", city_hint: "Ashburn" }
+    Asia-SE:   { country: "SG", city_hint: "Singapore" }
+    SA-East:   { country: "BR", city_hint: "Sao Paulo" }
+  max_results_per_measurement: 2000
+
+paths:
+  raw: "../data/raw"
+  processed: "../data/processed"
+  figures: "../figures"

@@ -1,0 +1,20 @@
+genres,n_games,avg_rating,avg_playtime,avg_added
+Action,290,3.4,6.24,3838.61
+Indie,136,3.3,4.19,3235.67
+Adventure,125,3.5,6.18,3331.93
+RPG,96,3.41,8.36,3921.61
+Strategy,80,3.31,4.92,2829.31
+Shooter,79,3.51,7.23,4741.37
+Simulation,62,3.46,5.66,3522.92
+Casual,48,3.38,4.48,2977.79
+Massively Multiplayer,42,3.05,6.88,3738.0
+Sports,34,3.18,4.0,3065.94
+Racing,30,3.28,4.57,3333.23
+Arcade,22,3.73,3.95,3127.55
+Fighting,13,3.76,5.23,3785.38
+Platformer,13,3.69,3.38,3156.38
+Puzzle,13,3.77,3.92,2680.38
+Card,8,3.38,3.25,2344.25
+Board Games,6,3.28,3.33,2727.5
+Family,4,3.69,4.0,1928.0
+Educational,1,1.88,1.0,2672.0

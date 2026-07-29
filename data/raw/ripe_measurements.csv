@@ -1,0 +1,5 @@
+region,country,anchor_fqdn,anchor_city,measurement_id,participant_count
+EU-West,DE,de-ffo-as55002.anchors.atlas.ripe.net,Frankfurt,18114639,1031
+NA-East,US,us-abn-as208722.anchors.atlas.ripe.net,Ashburn,50894291,1036
+Asia-SE,SG,sg-sin-as12008.anchors.atlas.ripe.net,Singapore,29779918,1033
+SA-East,BR,br-sao-as22548.anchors.atlas.ripe.net,Sao Paulo,17142952,1031

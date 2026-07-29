@@ -1,0 +1,5 @@
+region,priority_score_100ms,priority_score_60ms,pct_markets_lt60ms,pct_markets_lt100ms
+EU-West,0.333,0.333,33.3,33.3
+Asia-SE,0.278,0.111,11.1,44.4
+NA-East,0.278,0.056,11.1,44.4
+SA-East,0.111,0.111,11.1,11.1
